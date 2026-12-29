@@ -1,0 +1,11 @@
+# anh dia va model sinh ra khi chay, khong commit
+data/images/
+data/model/
+*.pkl
+*.img
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/

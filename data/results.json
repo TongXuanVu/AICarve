@@ -1,0 +1,1534 @@
+{
+ "contiguous": {
+  "signature": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 2894984,
+   "written_ratio": 0.08627724647521973,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    }
+   },
+   "seconds": 0.3507242202758789,
+   "validator_calls": 0,
+   "headers_scanned": 90
+  },
+  "bgc": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 2894984,
+   "written_ratio": 0.08627724647521973,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    }
+   },
+   "seconds": 0.5524756908416748,
+   "validator_calls": 90,
+   "headers_scanned": 90
+  },
+  "ai": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 2894984,
+   "written_ratio": 0.08627724647521973,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 1.0,
+     "precision": 1.0,
+     "matched": 90,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "pdf": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     },
+     "zip": {
+      "matched": 30,
+      "total": 30,
+      "recall": 1.0
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 90,
+      "total": 90,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 0,
+      "recall": 0.0
+     }
+    }
+   },
+   "seconds": 2.4104557037353516,
+   "validator_calls": 90,
+   "headers_scanned": 90
+  }
+ },
+ "gap": {
+  "signature": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 3471475,
+   "written_ratio": 0.10345801711082458,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.16666666666666666,
+     "precision": 0.16666666666666666,
+     "matched": 15,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.25555555555555554,
+     "precision": 0.25555555555555554,
+     "matched": 23,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.16666666666666666,
+     "precision": 0.16666666666666666,
+     "matched": 15,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 0,
+      "total": 30,
+      "recall": 0.0
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 4,
+      "total": 30,
+      "recall": 0.13333333333333333
+     },
+     "pdf": {
+      "matched": 10,
+      "total": 30,
+      "recall": 0.3333333333333333
+     },
+     "zip": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 0,
+      "total": 30,
+      "recall": 0.0
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 75,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 8,
+      "total": 75,
+      "recall": 0.10666666666666667
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 75,
+      "recall": 0.0
+     }
+    }
+   },
+   "seconds": 0.3476991653442383,
+   "validator_calls": 0,
+   "headers_scanned": 90
+  },
+  "bgc": {
+   "n_truth": 90,
+   "n_output": 29,
+   "unattributed": 0,
+   "written_bytes": 4190779,
+   "written_ratio": 0.12489494681358337,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.2111111111111111,
+     "precision": 0.6551724137931034,
+     "matched": 19,
+     "n_truth": 90,
+     "n_output": 29
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.2222222222222222,
+     "precision": 0.6896551724137931,
+     "matched": 20,
+     "n_truth": 90,
+     "n_output": 29
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.3111111111111111,
+     "precision": 0.9655172413793104,
+     "matched": 28,
+     "n_truth": 90,
+     "n_output": 29
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 12,
+      "total": 30,
+      "recall": 0.4
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 2,
+      "total": 30,
+      "recall": 0.06666666666666667
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 12,
+      "total": 30,
+      "recall": 0.4
+     },
+     "pdf": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     },
+     "zip": {
+      "matched": 2,
+      "total": 30,
+      "recall": 0.06666666666666667
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 12,
+      "total": 30,
+      "recall": 0.4
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 15,
+      "total": 75,
+      "recall": 0.2
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 16,
+      "total": 75,
+      "recall": 0.21333333333333335
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 24,
+      "total": 75,
+      "recall": 0.32
+     }
+    }
+   },
+   "seconds": 2.4980523586273193,
+   "validator_calls": 2452,
+   "headers_scanned": 90
+  },
+  "ai": {
+   "n_truth": 90,
+   "n_output": 21,
+   "unattributed": 0,
+   "written_bytes": 3959048,
+   "written_ratio": 0.11798882484436035,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.15555555555555556,
+     "precision": 0.6666666666666666,
+     "matched": 14,
+     "n_truth": 90,
+     "n_output": 21
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.16666666666666666,
+     "precision": 0.7142857142857143,
+     "matched": 15,
+     "n_truth": 90,
+     "n_output": 21
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.23333333333333334,
+     "precision": 1.0,
+     "matched": 21,
+     "n_truth": 90,
+     "n_output": 21
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "pdf": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "pdf": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "pdf": {
+      "matched": 8,
+      "total": 30,
+      "recall": 0.26666666666666666
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 10,
+      "total": 75,
+      "recall": 0.13333333333333333
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 11,
+      "total": 75,
+      "recall": 0.14666666666666667
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 17,
+      "total": 75,
+      "recall": 0.22666666666666666
+     }
+    }
+   },
+   "seconds": 7.89991021156311,
+   "validator_calls": 9871,
+   "headers_scanned": 90
+  }
+ },
+ "shuffled": {
+  "signature": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 6932958,
+   "written_ratio": 0.20661824941635132,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.16666666666666666,
+     "precision": 0.16666666666666666,
+     "matched": 15,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.23333333333333334,
+     "precision": 0.23333333333333334,
+     "matched": 21,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.2222222222222222,
+     "precision": 0.2222222222222222,
+     "matched": 20,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 0,
+      "total": 30,
+      "recall": 0.0
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 2,
+      "total": 30,
+      "recall": 0.06666666666666667
+     },
+     "pdf": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     },
+     "zip": {
+      "matched": 9,
+      "total": 30,
+      "recall": 0.3
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 75,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 6,
+      "total": 75,
+      "recall": 0.08
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 15,
+      "total": 15,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 5,
+      "total": 75,
+      "recall": 0.06666666666666667
+     }
+    }
+   },
+   "seconds": 0.33533263206481934,
+   "validator_calls": 0,
+   "headers_scanned": 90
+  },
+  "bgc": {
+   "n_truth": 90,
+   "n_output": 13,
+   "unattributed": 0,
+   "written_bytes": 3024605,
+   "written_ratio": 0.09014025330543518,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.044444444444444446,
+     "precision": 0.3076923076923077,
+     "matched": 4,
+     "n_truth": 90,
+     "n_output": 13
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.044444444444444446,
+     "precision": 0.3076923076923077,
+     "matched": 4,
+     "n_truth": 90,
+     "n_output": 13
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.1,
+     "precision": 0.6923076923076923,
+     "matched": 9,
+     "n_truth": 90,
+     "n_output": 13
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 0,
+      "total": 30,
+      "recall": 0.0
+     },
+     "pdf": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 0,
+      "total": 30,
+      "recall": 0.0
+     },
+     "pdf": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "pdf": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "zip": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 75,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 75,
+      "recall": 0.0
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 5,
+      "total": 75,
+      "recall": 0.06666666666666667
+     }
+    }
+   },
+   "seconds": 29.48812222480774,
+   "validator_calls": 48464,
+   "headers_scanned": 90
+  },
+  "ai": {
+   "n_truth": 90,
+   "n_output": 22,
+   "unattributed": 0,
+   "written_bytes": 3398363,
+   "written_ratio": 0.1012791097164154,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.1,
+     "precision": 0.4090909090909091,
+     "matched": 9,
+     "n_truth": 90,
+     "n_output": 22
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.1,
+     "precision": 0.4090909090909091,
+     "matched": 9,
+     "n_truth": 90,
+     "n_output": 22
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.18888888888888888,
+     "precision": 0.7727272727272727,
+     "matched": 17,
+     "n_truth": 90,
+     "n_output": 22
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "pdf": {
+      "matched": 7,
+      "total": 30,
+      "recall": 0.23333333333333334
+     },
+     "zip": {
+      "matched": 3,
+      "total": 30,
+      "recall": 0.1
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 5,
+      "total": 75,
+      "recall": 0.06666666666666667
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 5,
+      "total": 75,
+      "recall": 0.06666666666666667
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 4,
+      "total": 15,
+      "recall": 0.26666666666666666
+     },
+     "phan manh": {
+      "matched": 13,
+      "total": 75,
+      "recall": 0.17333333333333334
+     }
+    }
+   },
+   "seconds": 6.9904046058654785,
+   "validator_calls": 9996,
+   "headers_scanned": 90
+  }
+ },
+ "both": {
+  "signature": {
+   "n_truth": 90,
+   "n_output": 90,
+   "unattributed": 0,
+   "written_bytes": 4603966,
+   "written_ratio": 0.13720887899398804,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.2,
+     "precision": 0.2,
+     "matched": 18,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.2111111111111111,
+     "precision": 0.2111111111111111,
+     "matched": 19,
+     "n_truth": 90,
+     "n_output": 90
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.2,
+     "precision": 0.2,
+     "matched": 18,
+     "n_truth": 90,
+     "n_output": 90
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 11,
+      "total": 30,
+      "recall": 0.36666666666666664
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 12,
+      "total": 30,
+      "recall": 0.4
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 11,
+      "total": 30,
+      "recall": 0.36666666666666664
+     },
+     "zip": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 18,
+      "total": 18,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 72,
+      "recall": 0.0
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 18,
+      "total": 18,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 1,
+      "total": 72,
+      "recall": 0.013888888888888888
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 18,
+      "total": 18,
+      "recall": 1.0
+     },
+     "phan manh": {
+      "matched": 0,
+      "total": 72,
+      "recall": 0.0
+     }
+    }
+   },
+   "seconds": 0.34125423431396484,
+   "validator_calls": 0,
+   "headers_scanned": 90
+  },
+  "bgc": {
+   "n_truth": 90,
+   "n_output": 15,
+   "unattributed": 0,
+   "written_bytes": 3864910,
+   "written_ratio": 0.11518329381942749,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.07777777777777778,
+     "precision": 0.4666666666666667,
+     "matched": 7,
+     "n_truth": 90,
+     "n_output": 15
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.07777777777777778,
+     "precision": 0.4666666666666667,
+     "matched": 7,
+     "n_truth": 90,
+     "n_output": 15
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.12222222222222222,
+     "precision": 0.7333333333333333,
+     "matched": 11,
+     "n_truth": 90,
+     "n_output": 15
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 2,
+      "total": 30,
+      "recall": 0.06666666666666667
+     },
+     "pdf": {
+      "matched": 5,
+      "total": 30,
+      "recall": 0.16666666666666666
+     },
+     "zip": {
+      "matched": 4,
+      "total": 30,
+      "recall": 0.13333333333333333
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 2,
+      "total": 72,
+      "recall": 0.027777777777777776
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 2,
+      "total": 72,
+      "recall": 0.027777777777777776
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 6,
+      "total": 72,
+      "recall": 0.08333333333333333
+     }
+    }
+   },
+   "seconds": 23.306153059005737,
+   "validator_calls": 42694,
+   "headers_scanned": 90
+  },
+  "ai": {
+   "n_truth": 90,
+   "n_output": 16,
+   "unattributed": 0,
+   "written_bytes": 4053965,
+   "written_ratio": 0.12081757187843323,
+   "scores": {
+    "exact": {
+     "rule": "exact",
+     "recall": 0.06666666666666667,
+     "precision": 0.375,
+     "matched": 6,
+     "n_truth": 90,
+     "n_output": 16
+    },
+    "cover90": {
+     "rule": "cover90",
+     "recall": 0.06666666666666667,
+     "precision": 0.375,
+     "matched": 6,
+     "n_truth": 90,
+     "n_output": 16
+    },
+    "decodable": {
+     "rule": "decodable",
+     "recall": 0.12222222222222222,
+     "precision": 0.6875,
+     "matched": 11,
+     "n_truth": 90,
+     "n_output": 16
+    }
+   },
+   "per_type": {
+    "exact": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 4,
+      "total": 30,
+      "recall": 0.13333333333333333
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "cover90": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 4,
+      "total": 30,
+      "recall": 0.13333333333333333
+     },
+     "zip": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     }
+    },
+    "decodable": {
+     "jpg": {
+      "matched": 1,
+      "total": 30,
+      "recall": 0.03333333333333333
+     },
+     "pdf": {
+      "matched": 6,
+      "total": 30,
+      "recall": 0.2
+     },
+     "zip": {
+      "matched": 4,
+      "total": 30,
+      "recall": 0.13333333333333333
+     }
+    }
+   },
+   "fragmentation": {
+    "exact": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 1,
+      "total": 72,
+      "recall": 0.013888888888888888
+     }
+    },
+    "cover90": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 1,
+      "total": 72,
+      "recall": 0.013888888888888888
+     }
+    },
+    "decodable": {
+     "lien khoi": {
+      "matched": 5,
+      "total": 18,
+      "recall": 0.2777777777777778
+     },
+     "phan manh": {
+      "matched": 6,
+      "total": 72,
+      "recall": 0.08333333333333333
+     }
+    }
+   },
+   "seconds": 10.906548976898193,
+   "validator_calls": 14698,
+   "headers_scanned": 90
+  }
+ }
+}
